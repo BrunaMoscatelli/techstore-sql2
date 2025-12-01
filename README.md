@@ -82,4 +82,4 @@ O sistema registra:
 
 # 👩‍💻 Autoria
 
-Projeto desenvolvido por **Heloisa Araujo** para a disciplina de Banco de Dados.
+Projeto desenvolvido por **Bruna Moscatelli** para a disciplina de Banco de Dados.
